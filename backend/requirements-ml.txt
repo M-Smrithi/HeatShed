@@ -1,0 +1,7 @@
+# Optional extra algorithms for the ML pipeline. HeatShed works without them
+# (it always has Random Forest and scikit-learn's HistGradientBoosting) and reports
+# any algorithm it had to skip in the model card.
+#
+# macOS needs the OpenMP runtime first:   brew install libomp
+xgboost==3.4.1
+lightgbm==4.7.0

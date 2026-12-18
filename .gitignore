@@ -1,0 +1,83 @@
+# HeatShed: never commit secrets, local databases or generated files
+.env
+backend/.env
+backend/demo_credentials.txt
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+backend/.venv/
+
+# Node / build
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Generated data (rebuilt by the app or the ML pipeline)
+data/processed/
+data/ml/raw/
+data/ml/processed/
+data/ml/models/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# --- Added for the public GitHub repository ---
+# Any real environment file (only backend/.env.example is published)
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Databases, backups and dumps
+*.sqlite
+*.sqlite3
+*.sql
+*.bak
+*.dump
+backend/*.backup.db
+
+# Credentials and keys
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+secrets*.json
+
+# Raw and downloaded research datasets (download them yourself, see README)
+20520438.zip
+data/ml/raw/
+data/geo/kinfra_thumba_osm.geojson
+*.zip
+
+# ML artefacts (rebuilt with python -m app.ml.cli)
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+*.ckpt
+
+# Build output, coverage, logs, temp files
+build/
+.next/
+coverage/
+htmlcov/
+.coverage
+*.log
+*.tmp
+*.swp
+.cache/
+venv/
+env/
+Thumbs.db

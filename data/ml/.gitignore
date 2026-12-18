@@ -1,0 +1,5 @@
+# Downloaded datasets, processed tables and trained models stay on your machine.
+# Only this file and the README are tracked.
+*
+!.gitignore
+!README.md

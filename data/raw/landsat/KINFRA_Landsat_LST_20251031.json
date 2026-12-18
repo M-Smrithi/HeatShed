@@ -1,0 +1,10 @@
+{
+  "_note": "Metadata sidecar written by HeatShed from the team's Earth Engine export notes (15 Dec 2026). The .tif itself is unchanged.",
+  "satellite": "Landsat 9",
+  "acquisition_date": "2025-10-31",
+  "scene_cloud_cover": 0.2,
+  "product": "Landsat Collection 2 Level-2 Surface Temperature (ST_B10)",
+  "conversion": "(ST_B10 * 0.00341802 + 149) - 273.15",
+  "processing_note": "Exported from Google Earth Engine (1.5 km radius around KINFRA Thumba, 100 m, EPSG:32643) with preliminary QA_PIXEL masking.",
+  "source": "USGS Landsat Collection 2 via Google Earth Engine (non-commercial academic use)"
+}
